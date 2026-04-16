@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "00c29335a6dceae2",
+    "type": "split",
+    "children": [
+      {
+        "id": "bb4b98606f80aa71",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "88ae63382c0e4f04",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "线性方程相关/线性方程组的解.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "线性方程组的解"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ebc1a53e7265f33e",
+    "type": "split",
+    "children": [
+      {
+        "id": "f27cb283be02ba04",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4da3cab1ee2e91bb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "1f8edaee69f5faee",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "file:分解",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "a0801efccc71e491",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0bcddfd27dc183ca",
+    "type": "split",
+    "children": [
+      {
+        "id": "b304cc3be73f4376",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "affaf46b2e5f851c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Entrance.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Entrance 的反向链接列表"
+            }
+          },
+          {
+            "id": "221cb0cffff21ef5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "向量空间相关/四大基本子空间.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "四大基本子空间 的出链列表"
+            }
+          },
+          {
+            "id": "5106a42d70afb1a0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "90364dcbe30c0b66",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "dfe582a31303f77a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "向量空间相关/四大基本子空间.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "四大基本子空间 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "88ae63382c0e4f04",
+  "lastOpenFiles": [
+    "线性方程相关/最小二乘法.md",
+    "线性方程相关/线性方程组的解.md",
+    "Entrance.md",
+    "线性方程相关/线性方程组.md",
+    "向量空间相关/维数.md",
+    "向量空间相关/内积.md",
+    "向量空间相关/具有标准正交列的矩阵.md",
+    "向量空间相关/格拉姆-施密特正交化.md",
+    "向量空间相关/子空间.md",
+    "二次型与正定性/正定矩阵.md",
+    "矩阵相关/对于矩阵的理解.md",
+    "二次型与正定性/奇异值分解找最优解.md",
+    "二次型与正定性/合同变换.md",
+    "特征方程相关/矩阵对角化.md",
+    "向量空间相关/QR 分解.md",
+    "二次型与正定性/矩阵压缩.md",
+    "二次型与正定性/最小值原理.md",
+    "向量空间相关/线性变换.md",
+    "矩阵相关/矩阵.md",
+    "线性方程相关/三角分解.md",
+    "未命名",
+    "二次型与正定性/二次型.md",
+    "行列式.md",
+    "矩阵相关/矩阵的伪逆.md",
+    "二次型与正定性/奇异值分解.md",
+    "2f89d5a321dce6b1417415c4bfc25f61.jpg",
+    "二次型与正定性/奇异值.md",
+    "二次型与正定性/奇异向量.md",
+    "二次型与正定性",
+    "特征方程相关",
+    "线性方程相关",
+    "未命名.canvas",
+    "Pasted image 20260407161312.png",
+    "未命名 1.canvas",
+    "未命名 1.base",
+    "未命名.base",
+    "向量空间相关",
+    "矩阵相关",
+    "矩阵"
+  ]
+}
